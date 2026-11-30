@@ -221,7 +221,7 @@
               TarjetaAudio.mb-3(
                 texto="La leche por dentro: calidad, composición y señales que hablan"
                 tiempo
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                :audio="require_src('@/assets/curso/podcast/72210035_CF01_Podcast_01.mp3')"
                 @audio-hover="mostrarIndicadorTarjetaAudio = false")
 
 

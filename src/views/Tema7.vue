@@ -173,7 +173,7 @@
               TarjetaAudio.mb-3(
                 texto="Leche bajo control: señales, microorganismos y puntos críticos"
                 tiempo
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                :audio="require_src('@/assets/curso/podcast/72210035_CF01_Podcast_02.mp3')"
                 @audio-hover="mostrarIndicadorTarjetaAudio = false")
 
 
